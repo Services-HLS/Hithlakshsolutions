@@ -1,0 +1,101 @@
+# Basic rules for all crawlers
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /dashboard/
+Disallow: /secret/
+Disallow: /config/
+
+# OpenAI (ChatGPT & GPTBot)
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /private/
+Disallow: /admin/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /private/
+Disallow: /admin/
+
+# Anthropic (Claude AI)
+User-agent: Claude-Web
+Allow: /
+Disallow: /private/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /private/
+
+# Google (Gemini/Bard & Google-Extended)
+User-agent: Bard
+Allow: /
+Disallow: /private/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /private/
+
+# Common AI & Search Engine Crawlers
+User-agent: CCBot (Common Crawl)
+Allow: /
+Disallow: /private/
+
+User-agent: FacebookBot
+Allow: /
+Disallow: /private/
+
+User-agent: Applebot
+Allow: /
+Disallow: /private/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /private/
+
+# Block Scrapers & Bad Bots
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MauiBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: ZoominfoBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: AspiegelBot
+Disallow: /
+
+# Allow media files and assets
+Allow: /*.css$
+Allow: /*.js$
+Allow: /*.png$
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.gif$
+Allow: /*.svg$
+Allow: /*.webp$
+Allow: /*.ico$
+Allow: /*.woff$
+Allow: /*.woff2$
+Allow: /*.ttf$
+Allow: /*.eot$
+
+# Sitemap reference
+Sitemap: https://hithlakshsolutions.com/sitemap.xml

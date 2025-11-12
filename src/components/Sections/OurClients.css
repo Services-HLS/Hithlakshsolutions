@@ -1,0 +1,138 @@
+
+.clients-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clients-scroll {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE/Edge */
+  gap: 30px; /* reduced spacing */
+  padding: 20px;
+}
+
+.clients-scroll::-webkit-scrollbar {
+  display: none; /* Chrome/Safari */
+}
+
+.client-item {
+  min-width: 240px; /* smaller min width */
+  flex: 0 0 auto;
+}
+
+.client-logo {
+  max-height: 200px; /* increased logo size */
+  max-width: 300px; /* limit width */
+  object-fit: contain;
+}
+
+.client-name {
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Scroll buttons */
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+  cursor: pointer;
+  z-index: 10;
+  padding: 10px;
+  transition: background 0.3s ease;
+}
+
+.scroll-btn:hover {
+  background: #f2f2f2;
+}
+
+.left-btn {
+  left: -50px;
+}
+
+.right-btn {
+  right: -50px;
+}
+
+/* Partners Section (unchanged) */
+.partners-section {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.partners-title {
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 40px;
+}
+
+.partners-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.partner-col {
+  flex: 1;
+  min-width: 250px;
+  text-align: center;
+}
+
+.partner-subtitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0066cc;
+  margin-bottom: 20px;
+}
+
+.partner-logos {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.partner-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.partner-logo {
+  max-height: 100px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.partner-logo:hover {
+  transform: scale(1.2);
+}
+
+@media (max-width: 768px) {
+  .partners-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .left-btn {
+    left: -20px;
+  }
+
+  .right-btn {
+    right: -20px;
+  }
+}
